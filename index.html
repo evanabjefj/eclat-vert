@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Éclat Vert — création et entretien de jardins à Vallet.">
+  <title>Éclat Vert | Paysagiste à Vallet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="accueil">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#accueil" aria-label="Éclat Vert — Accueil">
+        <span class="brand-mark">EV</span>
+        <span>ÉCLAT <strong>VERT</strong></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#prestations">Prestations</a>
+        <a href="#realisations">Réalisations</a>
+        <a class="nav-cta" href="#contact">Me contacter</a>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <p class="eyebrow">Paysagiste à Vallet</p>
+      <h1>Votre jardin personnalisé<br><em>à portée de main</em></h1>
+      <p class="hero-text">Création, aménagement et entretien de jardins dans lesquels il fait bon vivre.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#contact">Demander un devis</a>
+        <a class="button button-link" href="#realisations">Découvrir nos réalisations <span>→</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro container" id="prestations">
+      <div>
+        <p class="eyebrow green">Nos savoir-faire</p>
+        <h2>Des jardins qui vous ressemblent</h2>
+      </div>
+      <p>De la première idée jusqu’à l’entretien saisonnier, Éclat Vert imagine et entretient des espaces extérieurs accueillants, durables et faciles à vivre.</p>
+    </section>
+
+    <section class="services container">
+      <article class="service-card">
+        <span class="service-number">01</span>
+        <div class="service-icon" aria-hidden="true">◒</div>
+        <h3>Création de jardin</h3>
+        <p>Conception sur mesure, plantations, allées, terrasses et aménagements adaptés à votre terrain.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-number">02</span>
+        <div class="service-icon" aria-hidden="true">✣</div>
+        <h3>Entretien</h3>
+        <p>Tonte, taille, désherbage et soins réguliers pour préserver la beauté de votre extérieur toute l’année.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-number">03</span>
+        <div class="service-icon" aria-hidden="true">⌁</div>
+        <h3>Conseils personnalisés</h3>
+        <p>Des solutions végétales et pratiques pensées pour vos envies, votre budget et votre environnement.</p>
+      </article>
+    </section>
+
+    <section class="gallery-section" id="realisations">
+      <div class="container gallery-heading">
+        <div>
+          <p class="eyebrow green">Nos réalisations</p>
+          <h2>Le jardin prend vie</h2>
+        </div>
+      </div>
+      <div class="gallery container">
+        <figure class="gallery-large">
+          <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1200&q=85" alt="Jardin paysager contemporain">
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1599685315640-9ceab2f581f3?auto=format&fit=crop&w=900&q=85" alt="Terrasse fleurie">
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=900&q=85" alt="Allée entourée de végétation">
+        </figure>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contactez-nous</p>
+          <h2>Votre projet commence ici</h2>
+          <p>Une envie, une question ou un devis ? Parlons ensemble de votre extérieur.</p>
+          <div class="contact-details">
+            <a href="tel:+33654768532"><span>Téléphone</span><strong>06 54 76 85 32</strong></a>
+            <a href="mailto:evan.laot@gmail.com"><span>E-mail</span><strong>evan.laot@gmail.com</strong></a>
+            <div><span>Zone d’intervention</span><strong>Vallet et alentours</strong></div>
+          </div>
+        </div>
+        <form class="contact-form" action="mailto:evan.laot@gmail.com" method="post" enctype="text/plain">
+          <label>Votre nom
+            <input type="text" name="nom" required>
+          </label>
+          <label>Votre e-mail
+            <input type="email" name="email" required>
+          </label>
+          <label>Votre projet
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Envoyer votre demande</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="#accueil"><span class="brand-mark">EV</span><span>ÉCLAT <strong>VERT</strong></span></a>
+      <p>Création & entretien de jardins — Vallet</p>
+      <p>© <span id="year"></span> Éclat Vert</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
